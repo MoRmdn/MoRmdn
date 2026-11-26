@@ -132,7 +132,7 @@ Five chapters that unlock in order, progress saved to Postgres, and answers kept
 
 | Period | Role | Company | Location |
 |:--|:--|:--|:--|
-| **2025.01 → now** | **Flutter Developer** | **[MisMar](https://mismarapp.com/)** | **KSA · remote** |
+| **2025.01 → now** | **Software Engineer** | **[MisMar](https://mismarapp.com/)** | **KSA · remote** |
 | 2024.01 → 2026.01 | Mid-Level Flutter Developer | Ebdda LTD | Libya · remote |
 | 2023.12 → 2024.12 | Mid-Level Flutter Developer | Arcit-AI | KSA · remote |
 | 2023.03 → 2025.01 | Mid-Level Flutter Developer | Demeter | Morocco · remote |
